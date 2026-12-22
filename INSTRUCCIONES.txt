@@ -3,7 +3,7 @@ ARK CONFIG (Survival Ascended)
 
 Que trae
 --------
-- autoexec-XXgb.txt       Comandos para PvP: saca sombras, niebla, pasto y efectos. Uno por cada
+- XXvram.txt              Comandos para PvP: saca sombras, niebla, pasto y efectos. Uno por cada
                           cantidad de memoria de video (6, 8, 10, 12 y 16 GB).
 - parametros-steam.txt    Las opciones de inicio para Steam.
 - mis-ajustes\            Mis binds (Input.ini) y mis opciones (GameUserSettings.ini). Opcional.
@@ -14,7 +14,7 @@ Donde va cada archivo
 Para abrir la carpeta del juego: en Steam, clic derecho en ARK: Survival Ascended >
 Administrar > Explorar archivos locales.
 
-  autoexec-XXgb.txt (solo el de tu placa)
+  XXvram.txt (solo el de tu placa)
       -> ShooterGame\Binaries\Win64
 
   mis-ajustes\Input.ini              (opcional)
@@ -40,7 +40,7 @@ Administrar > Explorar archivos locales.
 2) Cargarlo (cada vez que abris el juego)
 -----------------------------------------
 - Abri la consola (tecla Tab; si usas mi Input.ini, la tecla |).
-- Escribi el nombre de tu archivo, por ejemplo:  exec autoexec-10gb.txt
+- Escribi el nombre de tu archivo, por ejemplo:  exec 10vram.txt
 - La flecha arriba en la consola repite lo ultimo que escribiste.
 
 
