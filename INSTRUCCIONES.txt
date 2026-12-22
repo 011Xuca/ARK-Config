@@ -9,6 +9,22 @@ Que trae
 - mis-ajustes\            Mis binds (Input.ini) y mis opciones (GameUserSettings.ini). Opcional.
 
 
+Donde va cada archivo
+---------------------
+Para abrir la carpeta del juego: en Steam, clic derecho en ARK: Survival Ascended >
+Administrar > Explorar archivos locales.
+
+  autoexec-XXgb.txt (solo el de tu placa)
+      -> ShooterGame\Binaries\Win64
+
+  mis-ajustes\Input.ini              (opcional)
+  mis-ajustes\GameUserSettings.ini   (opcional)
+      -> ShooterGame\Saved\Config\Windows
+
+  parametros-steam.txt
+      -> No se copia: se pega en Steam > Propiedades > Opciones de lanzamiento.
+
+
 1) Poner el autoexec
 --------------------
 - Elegi el archivo segun la memoria de tu placa de video. Para verla: Administrador de tareas
