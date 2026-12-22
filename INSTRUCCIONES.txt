@@ -1,0 +1,76 @@
+ARK CONFIG (Survival Ascended)
+=====================
+
+Que trae
+--------
+- autoexec-XXgb.txt       Comandos para PvP: saca sombras, niebla, pasto y efectos. Uno por cada
+                          cantidad de memoria de video (6, 8, 10, 12 y 16 GB).
+- parametros-steam.txt    Las opciones de inicio para Steam.
+- mis-ajustes\            Mis binds (Input.ini) y mis opciones (GameUserSettings.ini). Opcional.
+
+
+1) Poner el autoexec
+--------------------
+- Elegi el archivo segun la memoria de tu placa de video. Para verla: Administrador de tareas
+  (Ctrl + Shift + Esc) > Rendimiento > GPU > "Memoria de GPU dedicada".
+  (Si tenes mas de 16 GB usa el de 16; si tenes menos de 6, el de 6.)
+- En Steam, clic derecho en ARK: Survival Ascended > Administrar > Explorar archivos locales.
+- Entra a:  ShooterGame > Binaries > Win64
+  (si Steam esta en el disco C, por defecto es:
+   C:\Program Files (x86)\Steam\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64)
+- Copia ahi el archivo que elegiste.
+
+
+2) Cargarlo (cada vez que abris el juego)
+-----------------------------------------
+- Abri la consola (tecla Tab; si usas mi Input.ini, la tecla |).
+- Escribi el nombre de tu archivo, por ejemplo:  exec autoexec-10gb.txt
+- La flecha arriba en la consola repite lo ultimo que escribiste.
+
+
+3) Opciones de inicio de Steam
+------------------------------
+- En Steam, clic derecho en ARK: Survival Ascended > Propiedades > General.
+- En "Opciones de lanzamiento" pega lo que esta en parametros-steam.txt:
+
+    -NoSplash
+
+  -NoSplash    Saca la pantalla de carga del principio.
+
+
+4) Mis binds y ajustes (opcional)
+---------------------------------
+- Con el juego CERRADO, entra a:  ShooterGame > Saved > Config > Windows
+- Guarda una copia de tus Input.ini y GameUserSettings.ini por si queres volver.
+- Copia ahi los que estan en mis-ajustes. Podes copiar solo Input.ini (solo los binds).
+- Mi GameUserSettings.ini esta hecho para un monitor 2560x1440: despues revisa la resolucion.
+
+
+Como adaptarlo a tu placa
+-------------------------
+Entre los archivos solo cambian dos lineas:
+
+  Memoria de video   r.Streaming.PoolSize   r.Nanite.MaxPixelsPerEdge
+  6 GB               3072                   4
+  8 GB               4096                   4
+  10 GB              6144                   2
+  12 GB              7168                   2
+  16 GB o mas        8192                   2
+
+- r.Streaming.PoolSize: memoria de video (en MB) que se usa para texturas. Si se traba al
+  llegar a bases grandes o las texturas tardan en cargar, proba el escalon de abajo.
+- r.Nanite.MaxPixelsPerEdge: detalle de la geometria. 2 = se ven mejor las formas a lo lejos.
+  4 = menos detalle y algo mas de FPS. Depende de la potencia de la placa mas que de la memoria.
+
+
+Para tener en cuenta
+--------------------
+- El autoexec saca el agua, el pasto y la niebla. Algunos servidores pueden no permitirlo:
+  revisa las reglas antes de usarlo.
+- Si algo se ve muy raro, cerra el juego y abrilo sin ejecutar el autoexec.
+- Despues de una actualizacion del juego algun comando puede dejar de andar.
+
+Creditos
+--------
+Hecho por 011Xuca
+Redes: https://linktr.ee/011xuca
